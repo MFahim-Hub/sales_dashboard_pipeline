@@ -22,8 +22,6 @@ The cleaned and modelled tables were exported to CSV and used to build a Tableau
 
 
 
-
-
 The final result is a complete analytics pipeline showing the full journey from raw data to business insights.
 Pipeline Overview
 Code
@@ -40,19 +38,23 @@ CSV Exports (Analytics-ready tables)
 Tableau (Dashboard and insights)
         ↓
 GitHub (Documentation and publishing)
- 
+
+
+ 
 Project Plan
 1. Data Acquisition and Initial Understanding (Kaggle → Excel)
 •	Download dataset
 •	Explore structure, missing values, and column types
 •	Define project goals and expected insights
 Outcome: Clear understanding of the dataset.
+
 2. Raw Data Validation (Excel → DB Browser)
 •	Import CSV into DB Browser
 •	Run sanity checks: preview rows, count records, inspect types
 •	Identify nulls, duplicates, and unexpected values
 •	Document issues to address later
 Outcome: Validated raw dataset.
+
 3. Data Cleaning and Modelling (DB Browser → DuckDB)
 •	Upload CSV into Colab
 •	Build the stg_sales staging model
@@ -60,18 +62,23 @@ Outcome: Validated raw dataset.
 •	Run data quality tests
 •	Export final tables to CSV
 Outcome: Clean, analytics ready dataset.
+
 4. Visualisation and Insight Development (DuckDB → Tableau)
 •	Import CSVs into Tableau
 •	Build KPIs and charts
 •	Design dashboard layout
 •	Publish to Tableau Public
 Outcome: Professional, interactive dashboard.
+
 5. Documentation and Publishing (Pipeline → GitHub & LinkedIn)
 •	Write project summary
 •	Create README
 •	Upload all files
 •	Publish dashboard
 •	Write LinkedIn post
+
+
+
 Repository Structure
 project/
 │
